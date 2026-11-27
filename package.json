@@ -1,0 +1,26 @@
+{
+  "name": "hunter00exe-baileys",
+  "version": "1.0.0",
+  "description": "Custom WhatsApp Baileys Wrapper by HUNTER00EXE with Pairing Code Authentication",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node example/bot.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "pairing-code",
+    "hunter00exe",
+    "bot"
+  ],
+  "author": "HUNTER00EXE",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
